@@ -4,16 +4,16 @@ The rokka-wordpress-plugin provides cli-commands that can be executed via wp_cli
 Creates stack on rokka.
 
 ## OPTIONS
---name=<stack-name>
+`--name=<stack-name>`
 : The name of the stack to create.
 
---width=<stack-width>
+`--width=<stack-width>`
 : The width of the stack to create.
 
---height=<stack-height>
+`--height=<stack-height>`
 : The height of the stack to create.
 
-[--crop]
+`[--crop]`
 : Whether or not the stack should be cropped.
 ---
 default: false
@@ -27,7 +27,7 @@ default: false
 Creates noop stack (full size stack) on rokka.
 
 ## OPTIONS
---name=<stack-name>
+`--name=<stack-name>`
 : The name of the stack to create.
 ---
 default: full
