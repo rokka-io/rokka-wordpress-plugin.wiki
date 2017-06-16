@@ -14,10 +14,7 @@ Creates stack on rokka.
 : The height of the stack to create.
 
 `[--crop]`
-: Whether or not the stack should be cropped.
----
-default: false
----
+: Whether or not the stack should be cropped. Default: _false_
 
 ## EXAMPLE
 `wp rokka create_stack --name=banner-large --width=1600 --height=700 --crop`
@@ -28,10 +25,7 @@ Creates noop stack (full size stack) on rokka.
 
 ## OPTIONS
 `--name=<stack-name>`
-: The name of the stack to create.
----
-default: full
----
+: The name of the stack to create. Default: _full_
 
 ## EXAMPLE
 `wp rokka create_noop_stack --name=full`
